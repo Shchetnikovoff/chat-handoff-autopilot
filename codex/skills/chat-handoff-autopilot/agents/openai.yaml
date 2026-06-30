@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat Handoff"
+  short_description: "Creates compact HANDOFF.md and restores token-saving context between Codex chats"
+  default_prompt: "Use $chat-handoff-autopilot to create or restore compact handoff context from HANDOFF.md, project memory, or a Codex thread id, then continue from the next checkpoint."
